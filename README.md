@@ -2,7 +2,7 @@
 
 This repository contains the C++ coursework project for the Object-Oriented Programming course. The software simulates an inventory management system for a sports nutrition store ("IronFuel Nutritions"), allowing users to track, sort, purchase, and filter products.
  
-## 📌 Project Features & Coursework Criteria Fulfilled
+##  Project Features & Coursework Criteria Fulfilled
 
 This project strictly adheres to the coursework requirements:
 
@@ -23,7 +23,7 @@ This project strictly adheres to the coursework requirements:
 * `src/Inventory.h` / `.cpp` - Manager class handling storage and logic.
 * `src/main.cpp` - Entry point demonstrating functionality.
 
-## 🚀 How to Compile and Run
+##  How to Compile and Run
 
 This project is cross-platform and can be built using CMake or any C++17 compatible compiler.
 
