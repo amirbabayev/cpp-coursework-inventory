@@ -9,11 +9,11 @@ This project strictly adheres to the coursework requirements:
 * **Polymorphism & Inheritance:** Features at least two levels of inheritance and four separate classes. 
     * *Hierarchy:* `Product` (Base) ➔ `NutritionSupplement` (Level 1) ➔ `Protein` / `Creatine` (Level 2).
 * **Separation of Files:** All classes are cleanly separated into `.h` (header) and `.cpp` (implementation) files inside the `src/` directory.
-* **Containers & Algorithms:** * Uses `std::vector` with `std::shared_ptr` to store polymorphic objects.
+* **Containers & Algorithms:**  Uses `std::vector` with `std::shared_ptr` to store polymorphic objects.
     * Implements two algorithms: `std::sort` (sorting by price) and `std::find_if` (locating products).
 * **Error Management:** Implements exception handling (`std::runtime_error`) to prevent purchasing more stock than is currently available.
 * **Reasonably Useful Function:** Solves a real-world business problem (inventory tracking and transaction validation).
-* ** BONUS IMPLEMENTED:** Includes a user-defined generic (template) method `getProductsByType<T>()` in the `Inventory` class to filter the inventory by specific derived class types.
+* BONUS IMPLEMENTED: Includes a user-defined generic (template) method `getProductsByType<T>()` in the `Inventory` class to filter the inventory by specific derived class types.
 
 ## Project Structure
 
